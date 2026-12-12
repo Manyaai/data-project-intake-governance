@@ -1,14 +1,14 @@
-#Governed Data Project Intake & Prioritisation Process
+**Governed Data Project Intake & Prioritisation Process** 
 
-Intern: Manya Jain
-Role: Data Science Project Coordinator Intern (Ahmedabad)
+Intern: Manya Jain 
+Role: Data Science Project Coordinator Intern (Ahmedabad) 
 Program: YuvaIntern Virtual Internship Program
 
-Project Overview
+**Project Overview:**
 
 An eight-person analytics team in Ahmedabad supporting Sales, Finance, Operations, and HR faced chronic overload from ad hoc data requests, duplicated dashboards, high rework rates, and stakeholder frustration over perceived political prioritisation. This repository provides an end-to-end governed intake, weighted scoring, and quarterly capacity planning framework.
 
-Repository Contents
+**Repository Contents:**
 
 • Ahmedabad_Data_Project_Intake_Governance_Report.docx: Complete project report covering historical log diagnostics, mandatory intake form design, sensitivity-tested scoring weights, SLAs, RACI matrix, quarterly capacity simulation, governance KPIs, and a business unit rollout memo.
 • Ahmedabad_Data_Intake_Scoring_Capacity_Workbook.xlsx: Multi-tab Excel model containing:
@@ -18,7 +18,7 @@ Repository Contents
 	• 4_Weight_Sensitivity_Test: Calibration across four weight schemes verifying top-10 stability.
 	• 5_Intake_Form_Schema: Mandatory field definitions and triage validation rules.
 
-Key Governance Targets
+**Key Governance Targets:**
 
 • Triage SLA: 95%+ of incoming requests reviewed and sized within 2 working days.
 • Outcome Linkage: At least 70% of delivered projects tied to a verified business outcome within 30 days.
