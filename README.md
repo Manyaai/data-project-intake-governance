@@ -1,14 +1,17 @@
 **Governed Data Project Intake & Prioritisation Process** 
 
+
 Intern: Manya Jain 
 
 Role: Data Science Project Coordinator Intern (Ahmedabad) 
 
 Program: YuvaIntern Virtual Internship Program
 
+
 **Project Overview:**
 
 An eight-person analytics team in Ahmedabad supporting Sales, Finance, Operations, and HR faced chronic overload from ad hoc data requests, duplicated dashboards, high rework rates, and stakeholder frustration over perceived political prioritisation. This repository provides an end-to-end governed intake, weighted scoring, and quarterly capacity planning framework.
+
 
 **Repository Contents:**
 
@@ -20,6 +23,7 @@ An eight-person analytics team in Ahmedabad supporting Sales, Finance, Operation
 	• 3_Ranked_Backlog_Capacity: 30 scored requests ranked by priority and simulated across 6 two-week sprints.
 	• 4_Weight_Sensitivity_Test: Calibration across four weight schemes verifying top-10 stability.
 	• 5_Intake_Form_Schema: Mandatory field definitions and triage validation rules.
+	
 
 **Key Governance Targets:**
 
