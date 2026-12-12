@@ -15,9 +15,9 @@ An eight-person analytics team in Ahmedabad supporting Sales, Finance, Operation
 
 **Repository Contents:**
 
-• Ahmedabad_Data_Project_Intake_Governance_Report.docx: Complete project report covering historical log diagnostics, mandatory intake form design, sensitivity-tested scoring weights, SLAs, RACI matrix, quarterly capacity simulation, governance KPIs, and a business unit rollout memo.
+• Data_Project_Report.docx: Complete project report covering historical log diagnostics, mandatory intake form design, sensitivity-tested scoring weights, SLAs, RACI matrix, quarterly capacity simulation, governance KPIs, and a business unit rollout memo.
 
-• Ahmedabad_Data_Intake_Scoring_Capacity_Workbook.xlsx: Multi-tab Excel model containing:
+• Data_Scoring_Capacity_Workbook.xlsx: Multi-tab Excel model containing:
 
 	• 1_Executive_Summary: Baseline metrics and quarterly capacity parameters.
 	
