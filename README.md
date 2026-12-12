@@ -18,10 +18,15 @@ An eight-person analytics team in Ahmedabad supporting Sales, Finance, Operation
 • Ahmedabad_Data_Project_Intake_Governance_Report.docx: Complete project report covering historical log diagnostics, mandatory intake form design, sensitivity-tested scoring weights, SLAs, RACI matrix, quarterly capacity simulation, governance KPIs, and a business unit rollout memo.
 
 • Ahmedabad_Data_Intake_Scoring_Capacity_Workbook.xlsx: Multi-tab Excel model containing:
+
 	• 1_Executive_Summary: Baseline metrics and quarterly capacity parameters.
+	
 	• 2_Historical_Log_60: Synthetic log of 60 past requests with lead times, rework flags, and value outcomes.
+	
 	• 3_Ranked_Backlog_Capacity: 30 scored requests ranked by priority and simulated across 6 two-week sprints.
+	
 	• 4_Weight_Sensitivity_Test: Calibration across four weight schemes verifying top-10 stability.
+	
 	• 5_Intake_Form_Schema: Mandatory field definitions and triage validation rules.
 	
 
